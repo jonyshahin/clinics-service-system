@@ -10,10 +10,19 @@ Route::get('/', function () {
     ]);
 })->name('home');
 
+Route::get('/clinic/unad', function () {
+    return Inertia::render('Clinics/Unad/Welcome');
+})->name('clinic.unad');
+
+Route::get('/unad', function () {
+    return Inertia::render('Clinics/Unad/PublicLanding');
+})->name('unad.public');
+
+
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::get('dashboard', function () {
         return Inertia::render('dashboard');
     })->name('dashboard');
 });
 
-require __DIR__.'/settings.php';
+require __DIR__ . '/settings.php';
