@@ -27,6 +27,84 @@ export default function UnadClinicPublicLanding() {
                     .fade-in-slow { animation: fadeIn 1.4s ease-out forwards; }
                 `}
                 </style>
+                <title>
+                    {isArabic ? 'عيادة الدكتور عناد – جلدية وتجميل' : 'Dr. Unad Clinic – Dermatology & Aesthetics'}
+                </title>
+
+                <meta
+                    name="description"
+                    content={
+                        isArabic
+                            ? 'عيادة الدكتور عناد تقدم خدمات جلدية وتجميلية حديثة في أربيل مع نتائج طبيعية.'
+                            : 'Dr. Unad Clinic offers modern dermatology and aesthetic care in Erbil with natural results.'
+                    }
+                />
+
+                <meta
+                    name="keywords"
+                    content={
+                        isArabic
+                            ? 'عيادة عناد, جلدية أربيل, تجميل أربيل, علاج حب الشباب, تصبغات'
+                            : 'Unad Clinic, dermatology Erbil, aesthetic clinic, skin care, acne treatment'
+                    }
+                />
+
+                <meta name="robots" content="index, follow" />
+                <link rel="canonical" href="https://your-domain.com/unad" />
+
+                {/* OpenGraph */}
+                <meta
+                    property="og:title"
+                    content={
+                        isArabic
+                            ? 'عيادة الدكتور عناد – جلدية وتجميل'
+                            : 'Dr. Unad Clinic – Dermatology & Aesthetic Care'
+                    }
+                />
+                <meta
+                    property="og:description"
+                    content={
+                        isArabic
+                            ? 'أفضل خدمات الجلدية والتجميل في أربيل.'
+                            : 'Leading dermatology & aesthetics clinic in Erbil.'
+                    }
+                />
+                <meta property="og:type" content="website" />
+                <meta property="og:url" content="https://your-domain.com/unad" />
+                <meta property="og:image" content="/images/unad-cover.jpg" />
+
+                {/* Twitter */}
+                <meta name="twitter:card" content="summary_large_image" />
+                <meta name="twitter:title" content={isArabic ? 'عيادة الدكتور عناد' : 'Dr. Unad Clinic'} />
+                <meta
+                    name="twitter:description"
+                    content={
+                        isArabic
+                            ? 'رعاية جلدية وتجميلية حديثة في أربيل.'
+                            : 'Modern dermatology & aesthetic care in Erbil.'
+                    }
+                />
+                <meta name="twitter:image" content="/images/unad-cover.jpg" />
+
+                {/* JSON-LD Schema */}
+                <script type="application/ld+json">
+                    {JSON.stringify({
+                        '@context': 'https://schema.org',
+                        '@type': 'MedicalClinic',
+                        name: isArabic ? 'عيادة الدكتور عناد' : 'Dr. Unad Clinic',
+                        image: '/images/unad-cover.jpg',
+                        url: 'https://clinics-service-system-dev-dzcp7n.laravel.cloud/unad',
+                        address: {
+                            '@type': 'PostalAddress',
+                            addressLocality: isArabic ? 'أربيل' : 'Erbil',
+                            addressCountry: 'IQ',
+                        },
+                        medicalSpecialty: ['Dermatology', 'CosmeticSurgery'],
+                        description: isArabic
+                            ? 'عيادة متخصصة تقدم خدمات جلدية وتجميلية حديثة.'
+                            : 'A specialized clinic offering modern dermatology and aesthetic services.',
+                    })}
+                </script>
             </Head>
 
             <div
